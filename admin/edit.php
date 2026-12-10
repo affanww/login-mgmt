@@ -28,7 +28,7 @@ $nama = $user['nama'];
 $alamat = $user['alamat'];
 $no_tlp = $user['no_telp'];
 $jk = $user['jk'];
-$level = $user['level'];
+$level = $user['akses'];
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $username = trim($_POST['username'] ?? '');
@@ -37,7 +37,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $alamat = trim($_POST['alamat'] ?? '');
     $no_tlp = trim($_POST['no_telp'] ?? '');
     $jk = $_POST['jk'] ?? '';
-    $level = $_POST['level'] ?? '';
+    $level = $_POST['akses'] ?? '';
 
     if ($username === '' || $nama === '' || $alamat === '' || $no_tlp === '') {
         $error = 'Username, nama, alamat, dan no. telepon wajib diisi.';
@@ -65,7 +65,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         } else {
             $upd = mysqli_prepare(
                 $koneksi,
-                'UPDATE `user_no.peserta` SET username = ?, nama = ?, alamat = ?, no_tlp = ?, jk = ?, level = ? WHERE id_user = ?'
+                'UPDATE `usr` SET username = ?, nama = ?, alamat = ?, no_telp = ?, jk = ?, akses = ? WHERE id_user = ?'
             );
             mysqli_stmt_bind_param($upd, 'ssssssi', $username, $nama, $alamat, $no_tlp, $jk, $level, $id);
         }
@@ -156,11 +156,11 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
         <div class="grid-2">
           <div class="form-group">
-            <label class="form-label" for="no_tlp">
+            <label class="form-label" for="no_telp">
               <span>No. Telepon</span>
               <span class="form-hint">Maks. 12</span>
             </label>
-            <input type="text" id="no_tlp" name="no_tlp" class="form-control" maxlength="12" required value="<?= e($no_tlp) ?>">
+            <input type="text" id="no_telp" name="no_telp" class="form-control" maxlength="12" required value="<?= e($no_tlp) ?>">
           </div>
 
           <div class="form-group">
@@ -173,8 +173,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         </div>
 
         <div class="form-group">
-          <label class="form-label" for="level"><span>Level Privilege</span></label>
-          <select id="level" name="level" class="form-control" required>
+          <label class="form-label" for="akses"><span>Level Privilege</span></label>
+          <select id="level" name="akses" class="form-control" required>
             <option value="umum" <?= $level === 'umum' ? 'selected' : '' ?>>umum</option>
             <option value="admin" <?= $level === 'admin' ? 'selected' : '' ?>>admin</option>
           </select>
