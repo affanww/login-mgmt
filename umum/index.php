@@ -5,7 +5,7 @@ require_once __DIR__ . '/../config/koneksi.php';
 cek_umum();
 
 $id_user = (int)$_SESSION['id_user'];
-$stmt = mysqli_prepare($koneksi, 'SELECT id_user, username, nama, alamat, no_tlp, jk, level FROM `user_no.peserta` WHERE id_user = ? LIMIT 1');
+$stmt = mysqli_prepare($koneksi, 'SELECT id_user, username, nama, alamat, no_telp, jk, akses FROM `usr` WHERE id_user = ? LIMIT 1');
 mysqli_stmt_bind_param($stmt, 'i', $id_user);
 mysqli_stmt_execute($stmt);
 $result = mysqli_stmt_get_result($stmt);
@@ -29,9 +29,9 @@ if (!$user) {
   <header class="topbar">
     <div class="topbar-inner">
       <div class="brand">
-        <div class="brand-logo">UKK</div>
+        <div class="brand-logo"></div>
         <div>
-          <div class="brand-title">ukk21_no.peserta</div>
+          <div class="brand-title"></div>
           <div class="brand-sub">Aplikasi Administrasi User &bull; Paket 1</div>
         </div>
       </div>
@@ -55,7 +55,7 @@ if (!$user) {
       <section class="card">
         <div class="card-header">
           <strong>Profil Pengguna</strong>
-          <span class="badge badge-umum">Level: <?= e($user['level']) ?></span>
+          <span class="badge badge-umum">Level: <?= e($user['akses']) ?></span>
         </div>
         <div class="card-body">
           <table>
@@ -78,7 +78,7 @@ if (!$user) {
               </tr>
               <tr>
                 <th>No. Telepon</th>
-                <td><?= e($user['no_tlp']) ?></td>
+                <td><?= e($user['no_telp']) ?></td>
               </tr>
               <tr>
                 <th>Jenis Kelamin</th>
