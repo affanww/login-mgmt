@@ -15,7 +15,7 @@ if ($id === (int)$_SESSION['id_user']) {
     exit;
 }
 
-$stmt = mysqli_prepare($koneksi, 'DELETE FROM `usr WHERE id_user = ?');
+$stmt = mysqli_prepare($koneksi, 'DELETE FROM usr WHERE id_user = ?');
 mysqli_stmt_bind_param($stmt, 'i', $id);
 mysqli_stmt_execute($stmt);
 mysqli_stmt_close($stmt);
