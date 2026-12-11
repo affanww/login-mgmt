@@ -1,6 +1,6 @@
-# Aplikasi Administrasi User (`ukk21_no.peserta`) — Versi PHP + MySQL + CSS
+# Aplikasi Administrasi User dengan PHP + MySQL + CSS
 
-Aplikasi Web menggunakan **PHP Native (MySQLi)**, **MySQL**, dan **CSS** untuk **Uji Kompetensi Keahlian (UKK) Tahun Pelajaran 2020/2021 — Paket 1 (Kode 2136)**.
+Aplikasi Web menggunakan **PHP Native (MySQLi)**, **MySQL**, dan **CSS** untuk **Proyek Akhir Kompetensi Keahlian Rekayasa Perangkat Lunak**.
 
 ## Struktur Folder
 ```text
@@ -26,14 +26,14 @@ ukk21_no.peserta/
 ```
 
 ## Cara Menjalankan (XAMPP / Laragon)
-1. Salin folder ini ke direktori web server Anda dan beri nama `ukk21_no.peserta`, misalnya:
-   - XAMPP: `C:\xampp\htdocs\ukk21_no.peserta`
-   - Laragon: `C:\laragon\www\ukk21_no.peserta`
+1. Salin folder ini ke direktori web server Anda dan beri nama `projek-akhir-php`, misalnya:
+   - XAMPP: `C:\xampp\htdocs\projek-akhir-php`
+   - Laragon: `C:\laragon\www\projek-akhir-php`
 2. Nyalakan **Apache** dan **MySQL** di XAMPP/Laragon.
-3. Buka **phpMyAdmin** (`http://localhost/phpmyadmin`), lalu impor file `database/ukk21_no.peserta.sql` (otomatis membuat database `ukk21_no.peserta`, tabel `user_no.peserta`, dan 3 akun demo).
-4. Jika MySQL Anda menggunakan password selain kosong, sesuaikan `$db_user` / `$db_pass` di `config/koneksi.php`.
-5. Buka browser ke `http://localhost/ukk21_no.peserta`.
+3. Buka **phpMyAdmin** (`http://localhost/phpmyadmin`), lalu impor file `database/praktik.sql` (otomatis membuat database `praktik`, tabel `usr`, dan 2 akun demo).
+4. Jika MySQL Anda menggunakan password, sesuaikan `$db_user` / `$db_pass` di `config/koneksi.php`.
+5. Buka browser ke `http://localhost/projek-akhir-php`.
 
 ## Akun Demo Bawaan
 - **Admin**: `admin` / `admin123`
-- **User Umum**: `user1` / `user123` atau `siti99` / `siti1234`
+- **User Umum**: `TEST`/`12345`
