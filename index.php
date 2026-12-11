@@ -20,7 +20,7 @@ $error = isset($_GET['error']) ? $_GET['error'] : '';
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Login — ukk21_no.peserta</title>
+  <title>Login — </title>
   <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
@@ -28,10 +28,8 @@ $error = isset($_GET['error']) ? $_GET['error'] : '';
     <div class="card" style="width: 100%; max-width: 420px;">
       <div class="card-body" style="padding: 28px;">
         <div class="brand" style="margin-bottom: 18px;">
-          <div class="brand-logo" style="width: 42px; height: 42px;">UKK</div>
           <div>
             <div class="brand-title">Aplikasi Administrasi User</div>
-            <div class="brand-sub">Site: <code>ukk21_no.peserta</code></div>
           </div>
         </div>
 
@@ -63,11 +61,7 @@ $error = isset($_GET['error']) ? $_GET['error'] : '';
           <button type="submit" class="btn btn-primary" style="width: 100%; padding: 10px;">Login</button>
         </form>
 
-        <div style="margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--border); font-size: 12px; color: var(--text-muted);">
-          <strong>Akun Demo Bawaan:</strong><br>
-          &bull; Admin: <code>admin</code> / <code>admin123</code><br>
-          &bull; User Umum: <code>user1</code> / <code>user123</code>
-        </div>
+       
       </div>
     </div>
   </main>

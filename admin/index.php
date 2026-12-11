@@ -44,17 +44,14 @@ mysqli_stmt_close($stmt);
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Halaman Indeks Admin — ukk21_no.peserta</title>
+  <title>Halaman Indeks Admin — </title>
   <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
   <header class="topbar">
     <div class="topbar-inner">
       <div class="brand">
-        <div class="brand-logo">UKK</div>
-        <div>
-          <div class="brand-title">ukk21_no.peserta</div>
-          <div class="brand-sub">Aplikasi Administrasi User &bull; Paket 1</div>
+          <div class="brand-sub">Aplikasi Administrasi User &bull; </div>
         </div>
       </div>
       <div class="user-nav">
@@ -69,7 +66,7 @@ mysqli_stmt_close($stmt);
     <div class="page-header">
       <div>
         <h1>Halaman Indeks Admin</h1>
-        <p>Kelola data pengguna pada tabel <code>user_no.peserta</code> (Create, Read, Update, Delete).</p>
+        <p>Kelola data pengguna pada tabel <code></code> (Create, Read, Update, Delete).</p>
       </div>
       <a href="tambah.php" class="btn btn-primary">+ Tambah User</a>
     </div>
